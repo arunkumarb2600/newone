@@ -1,0 +1,50 @@
+Level 1 — React Foundations
+
+What is React?
+
+JSX
+
+Components
+
+Props
+
+State
+
+Events
+
+Conditional UI
+
+Lists & keys
+
+Forms & controlled components
+Mini Project: Simple Task Tracker
+
+Level 2 — Intermediate React
+
+useState, useEffect, useRef, useReducer
+
+Reusable components
+
+React Router
+
+Custom styling approaches
+Mini Project: Multi-Page Notes App
+
+Level 3 — Advanced React
+
+Context API
+
+Custom hooks
+
+Performance optimization (memo, useMemo, useCallback)
+
+Authentication flow basics
+
+API integration (REST & React Query)
+
+File uploads
+
+Error boundaries
+
+Folder structure & best practices
+Mini Project: Full CRUD Dashboard with Auth
